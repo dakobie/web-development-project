@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dakobie's Journey to KSU</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anta&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        /* Colors used across the page */
+        :root {
+            --navy: #203354;
+            --gold: #fdbb30;
+            --card: #ffffff;
+            --text: #1c2230;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            font-family: "Source Sans 3", Arial, sans-serif;
+            font-size: 1.125rem;
+            line-height: 1.7;
+            background-color: var(--navy);
+            color: var(--text);
+        }
+
+        h1, h2, h3, nav {
+            font-family: "Anta", sans-serif;
+            line-height: 1.3;
+        }
+
+        /* Header and navigation */
+        header {
+            text-align: center;
+            padding: 40px 20px 20px;
+            color: white;
+            border-bottom: 4px solid var(--gold);
+        }
+
+        h1 {
+            margin: 0 0 20px;
+            font-size: clamp(1.8rem, 4vw, 2.8rem);
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 6px 20px;
+            border: 2px solid white;
+            border-radius: 30px;
+        }
+
+        nav a:hover,
+        nav a:focus,
+        nav a[aria-current="page"] {
+            background-color: var(--gold);
+            border-color: var(--gold);
+            color: var(--navy);
+        }
+
+        /* Story on the left, music on the right */
+        .container {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 30px;
+            align-items: start;
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        section, aside {
+            background-color: var(--card);
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            margin-top: 0;
+            color: var(--navy);
+            border-bottom: 3px solid var(--gold);
+            padding-bottom: 6px;
+        }
+
+        blockquote {
+            margin: 25px 0 0;
+            padding: 10px 20px;
+            border-left: 6px solid var(--gold);
+            font-size: 1.25rem;
+            font-style: italic;
+        }
+
+        /* Spotify recommendations */
+        aside { text-align: center; }
+
+        .song {
+            display: block;
+            margin-bottom: 25px;
+            color: var(--navy);
+            font-family: "Anta", sans-serif;
+        }
+
+        .song img {
+            display: block;
+            width: 100%;
+            max-width: 300px;
+            aspect-ratio: 1;
+            object-fit: cover;
+            margin: 0 auto 8px;
+            border-radius: 8px;
+        }
+
+        .song:hover img { opacity: 0.85; }
+
+        footer {
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        /* Stack into one column on phones and small windows */
+        @media (max-width: 800px) {
+            .container { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>An Inside Account of Dakobie's KSU Journey</h1>
+        <nav>
+            <a href="./index.html" aria-current="page">Home</a>
+            <a href="./about.html">About</a>
+            <a href="./contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <main>
+            <section>
+                <h2>Hiya, My Friend</h2>
+                <p>Hello from Kennesaw, Georgia! This website is about my journey to Kennesaw, and it is also the first website I have ever created. I am currently in a Web Design class where I have to make a website with several pages. This is also a chance to showcase my skills, so I hope this website lives up to expectations and is pleasing to the eye. I will also try to tell my story to the best of my ability, in order.</p>
+            </section>
+
+            <section>
+                <h2>The Past</h2>
+                <p>Before I went to Kennesaw State, I attended Middle Georgia State University (MGA). My first major was International Business. I imagined myself traveling across countries discussing business. It was honestly exciting, mostly because I really loved marketing and wanted to pursue something along those lines. Sadly, my major was removed from the school, so I switched to Interdisciplinary Studies. I wish I could explain what Interdisciplinary Studies was, but to be frank, I cannot.</p>
+                <p>I spent a year at MGA. After that year, I decided to take a gap year to focus on things I wanted to do, and I decided that computers were for me. My assumption was incorrect. Computers are not my thing, but I am resilient. I refuse to let something beat me (I am just a little overcompetitive).</p>
+                <p>I took my journey from my small town to Kennesaw so I could attend Kennesaw State University (KSU). I began to major in Information Technology (IT). Fun!!! I also chose to take classes online instead of in person, partially because I am not a people person.</p>
+                <blockquote>"I do not hate morning people. Morning has nothing to do with it."</blockquote>
+            </section>
+
+            <section>
+                <h2>The Present</h2>
+                <p>I currently work full time while still taking classes online. It has been kind of rough trying to balance everything, but I manage. Some classes get postponed because they are difficult, but you have to make the right decisions for your own mental sake. It is like choosing what to weigh in either hand.</p>
+                <p>That being said, it is my junior year, and I have been on the Dean's List three times and the President's List once. I plan to make the President's List again this year. My classes this year have been the hardest of my college career, but I think they are difficult for a reason. This is just another test to see if I will overcome, and I will try.</p>
+                <p>I am also still debating what to concentrate in. There are so many choices that it is kind of scary. My aunt wants me to choose cybersecurity, but I do not know if it is for me. I think every area of IT has its ups and downs. Some are better than others, but weighing them all is very hard.</p>
+            </section>
+
+            <section>
+                <h2>The Future</h2>
+                <p>What I have planned for the future is an internship. I want to get a great internship somewhere while I spend time tackling CompTIA certifications. I do not think it will happen that way, and I assume I will be taking my CompTIA exam before an internship.</p>
+                <p>I also plan to graduate, so fingers crossed. I want to focus on other things before I commit to my degree, but who knows. I am also happy with my degree because I can work in IT and still travel to other countries, which is exciting. The main focus for now is to get my bachelor's degree and commit to something. Thank you for your time.</p>
+            </section>
+        </main>
+
+        <aside>
+            <h2>Spotify Recommendations</h2>
+
+            <a class="song" href="https://open.spotify.com/track/04cYZCH74znS6dgdryrWLx?si=e09aa9bc60ac435c" target="_blank" rel="noopener">
+                <img src="./687f087a37c4cea81a84e5bf3221bd5c.490x368x1.png" alt="Picture for the Lana Del Rey recommendation">
+                Lana Del Rey
+            </a>
+
+            <a class="song" href="https://open.spotify.com/track/4UCiDcv0yO9tNLZbkZeBBA?si=b02bf07fad854ce8" target="_blank" rel="noopener">
+                <img src="./0caed778f28c7a603a3bf6411f7bf0df.png" alt="Picture for the Feng Suave recommendation">
+                Feng Suave
+            </a>
+        </aside>
+    </div>
+
+    <footer>Made by Dakobie in Kennesaw, Georgia</footer>
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About Dakobie</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anta&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        /* Colors used across the page */
+        :root {
+            --navy: #203354;
+            --gold: #fdbb30;
+            --card: #ffffff;
+            --text: #1c2230;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            font-family: "Source Sans 3", Arial, sans-serif;
+            font-size: 1.125rem;
+            line-height: 1.7;
+            background-color: var(--navy);
+            color: var(--text);
+        }
+
+        h1, h2, h3, nav {
+            font-family: "Anta", sans-serif;
+            line-height: 1.3;
+        }
+
+        /* Header and navigation */
+        header {
+            text-align: center;
+            padding: 40px 20px 20px;
+            color: white;
+            border-bottom: 4px solid var(--gold);
+        }
+
+        h1 {
+            margin: 0 0 20px;
+            font-size: clamp(1.8rem, 4vw, 2.8rem);
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 6px 20px;
+            border: 2px solid white;
+            border-radius: 30px;
+        }
+
+        nav a:hover,
+        nav a:focus,
+        nav a[aria-current="page"] {
+            background-color: var(--gold);
+            border-color: var(--gold);
+            color: var(--navy);
+        }
+
+        main {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            display: flow-root;   /* keeps the floated photo inside its card */
+            background-color: var(--card);
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            margin-top: 0;
+            color: var(--navy);
+            border-bottom: 3px solid var(--gold);
+            padding-bottom: 6px;
+        }
+
+        .photo {
+            float: left;
+            width: 320px;
+            max-width: 100%;
+            margin: 0 25px 15px 0;
+            border-radius: 8px;
+        }
+
+        footer {
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        @media (max-width: 600px) {
+            .photo { float: none; display: block; margin: 0 auto 20px; }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>About</h1>
+        <nav>
+            <a href="./index.html">Home</a>
+            <a href="./about.html" aria-current="page">About</a>
+            <a href="./contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>What's With the Site?</h2>
+            <p>This website is here to show my skills and also showcase a little bit about my life. The site offers many personal recommendations for things I think you might want to check out. It also serves as a portfolio.</p>
+        </section>
+
+        <section>
+            <h2>Who's the Mystery Man?</h2>
+            <img class="photo" src="./dakobie%20pics.jpg" alt="Photo of Dakobie">
+            <p>Hello family, my name is Dakobie! I'm a very simple person. I currently work often while keeping up with school. I have a passion for music and eating food. I think food is the key to someone's heart. Essentially, food and music are like a kiss from heaven in my book. I also enjoy shopping a little too much.</p>
+            <p>I have done so little in my life that it's insignificant compared to the time that has passed. I was class president of my graduating class. My parents own a restaurant where I sometimes work when I travel home. I currently own a BMW, but I'm planning on getting rid of it and buying something else. I have been in a play and recorded vocals for a song. I have a lot of experience watching Netflix, so I can give you some great movie and show choices.</p>
+            <p>My goal in life is to just live. I want to live a Zen life of balance. I want to be famous but humble. My way to fame, in my head, is by making music, but that's such a broad statement. If I can find the perfect balance in the songs I write and actually turn them into instrumentation, I believe I will make it. I also want to buy a new car and travel the world. I would love to visit Japan and Switzerland: Japan for the anime and Switzerland for the beauty. What more can one ask for but a life of success?</p>
+        </section>
+    </main>
+
+    <footer>Made by Dakobie in Kennesaw, Georgia</footer>
+</body>
+</html>
